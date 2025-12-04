@@ -1,1 +1,0 @@
-# Magnitude_in_shape_Lockton
